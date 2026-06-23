@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+backdrop-filter:blur(15px);
+background:rgba(255,255,255,0.08);
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#60a5fa;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:40px;
+max-width:900px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.hero span{
+color:#60a5fa;
+}
+
+.typing{
+font-size:1.5rem;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+border-radius:12px;
+background:#60a5fa;
+color:black;
+font-weight:600;
+text-decoration:none;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+color:#60a5fa;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.timeline{
+border-left:3px solid #60a5fa;
+padding-left:30px;
+}
+
+.timeline-item{
+margin-bottom:30px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+border-radius:12px;
+}
+
+.contact-form button{
+padding:15px 25px;
+background:#60a5fa;
+border:none;
+border-radius:12px;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+padding:20px;
+text-align:center;
+background:rgba(255,255,255,0.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Sai Saranya</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="glass">
+
+<h1>Hi, I'm <span>Chalumuru Sai Saranya</span></h1>
+
+<div class="typing" id="typing"></div>
+
+<p>
+Passionate Student • AI Enthusiast • Future Software Engineer • EntrepreneurAspiring Professional
+• Emerging Leader • Young Innovator • Tech Enthusiast
+• Future Engineer • Project Contributor • Creative Thinker • Problem Solver 
+• Lifelong Learner • Future Entrepreneur • Web Developer • Software Developer
+• Tech Explorer • Rising Talent • Trailblazer • Visionary Learner 
+• Growth-Oriented Individual • Digital Creator • Innovation Enthusiast 
+• Ambitious Professional
+</p>
+
+<br>
+
+<a href="#" class="btn">Download Resume</a>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+
+<p>
+
+I am a passionate student interested in Artificial Intelligence,
+Software Development and Entrepreneurship.
+
+I enjoy building impactful products that help students learn
+better and solve real-world problems.
+
+Hello everyone,
+my self Sai Saranya Chalumuru. 
+I am a passionate and enthusiastic learner with a strong interest in technology, web development, and project management.
+I enjoy building creative and practical solutions using technologies such as HTML, CSS, JavaScript, and Python.
+I am constantly exploring new skills and improving my knowledge through projects, online learning, and hands-on experience. 
+Recently, I have been working on developing my portfolio website and other innovative project ideas that help me strengthen my technical and problem-solving abilities. 
+Apart from technology, I enjoy reading and writing stories, listening to music, and continuously improving my communication skills.
+I believe in teamwork, adaptability, and lifelong learning, and I am excited to collaborate with talented professionals, contribute to meaningful projects, and gain valuable industry experience. 
+Thank you for giving me this opportunity, and I look forward to learning and growing with all of you.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="grid">
+
+<div class="card">Python</div>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Flask</div>
+<div class="card">GitHub</div>
+<div class="card">Figma</div>
+<div class="card">AI Tools</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Vidyapath AI</h3>
+<h4>
+    <a href="https://learn-mindscape.lovable.app" 
+    target="_blank">
+        View VidyaPath AI Project
+    </a>
+</h4>
+
+<p>
+AI-powered learning platform with quizzes,
+flashcards and summaries.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>ReVault</h3>
+
+<p>
+Smart waste management platform using AI.
+</p>
+
+</div>
+<div class="project-card">
+    <h3>EcoSmart</h3>
+    <p>
+        EcoSmart is a sustainability-focused project that promotes smart environmental solutions and eco-friendly practices through innovative ideas and research.
+    </p>
+
+    <h4>
+        <a href="https://www.magicslides.app/share/782604d0-3d5e-4cf0-994a-4bd3feebdb4c?title=ecosmart" target="_blank">
+            📊 View Project Presentation
+        </a>
+    </h4>
+</div>
+
+<div class="card">
+
+<h3>Community Service Portal</h3>
+
+<p>
+sustainbility project on ecoflowercycle
+</p>
+
+<div class="project-card">
+    <h3>FloraCycle Project</h3>
+    <p>
+        FloraCycle is a sustainability-focused web application designed to promote eco-friendly practices and environmental awareness.
+    </p>
+
+    <h4>
+        <a href="https://floracycleproject.onrender.com/" target="_blank">
+            🔗 View Live Project
+        </a>
+    </h4>
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2 class="section-title">Achievements</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Started Python Journey</h3>
+<p>2026</p>
+</div>
+
+<div class="timeline-item">
+<h3>Built First AI Project</h3>
+<p>2026</p>
+</div>
+
+<div class="timeline-item">
+<h3>Portfolio Launch</h3>
+<p>2026</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+<h3> chalumuru sai saranya</h3>
+<p> aspring project manager|Developer|Learner</p>
+
+<div class="card">
+
+<form class="contact-form">
+
+<input type="text" placeholder="chalumuru sai saranya">
+
+<input type="email" placeholder="saisaranyachamu@gmail.com">
+
+<textarea rows="5" placeholder="I'd love to hear from you.Send me a message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Chalumuru Sai Saranya</p>
+
+</footer>
+
+<script>
+
+const roles=[
+"Student",
+"AI Enthusiast",
+"Future Software Engineer",
+"Entrepreneur"
+];
+
+let i=0;
+
+setInterval(()=>{
+document.getElementById("typing").innerHTML=roles[i];
+i=(i+1)%roles.length;
+},1500);
+
+</script>
+
+</body>
+</html>
